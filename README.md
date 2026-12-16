@@ -1,13 +1,13 @@
 # E-Commerce-Transaction-Analysis-Revenue-Insights
 E-Commerce-Transaction-Analysis-Revenue-Insights using Python and interactive dashboard
 
-## Dataset
-The project uses a 10% sample of the Online Retail transaction dataset. The processed and enriched sales data is included in this repository.
-
 ## Project Overview
+This project performs an end-to-end Exploratory Data Analysis (EDA) on the UCI Online Retail Dataset. Containing over 500,000 real-world transactions from a UK-based online store, the dataset presents realistic challenges such as missing values, inconsistent data types, and cancelled orders. This project is from Roadmap.sh .
+
 This project focuses on analyzing e-commerce transaction data to understand business revenue performance, monthly sales trends, and country-wise revenue contribution.
 
-The objective is to transform raw transaction data into meaningful business insights and present the results through an interactive Power BI dashboard.
+## Dataset
+The project uses a 10% sample of the Online Retail transaction dataset. The processed and enriched sales data is included in this repository.
 
 ## Business Problem
 An e-commerce business wants to understand its revenue performance and identify the markets contributing most to its overall revenue.
@@ -19,11 +19,11 @@ The key business questions are:
 - Which countries generate the highest revenue?
 
 ## Tools & Technologies
-- **Python:** Data cleaning, preprocessing and analysis
-- **Pandas:** Data manipulation and analysis
-- **Matplotlib & Seaborn:** Data visualization
-- **Power BI:** Interactive dashboard development
-- **VS Code:** Python development environment
+- Python: Data cleaning, preprocessing and analysis
+- Pandas: Data manipulation and analysis
+- Matplotlib & Seaborn: Data visualization
+- Power BI: Interactive dashboard development
+- VS Code: Python development environment
 
 ## Project Workflow
 1. Data Inspection – Examined the dataset structure and data quality.
