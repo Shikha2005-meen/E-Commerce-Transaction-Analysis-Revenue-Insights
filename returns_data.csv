@@ -1,0 +1,130 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+574257,72818,Unknown Product,-3,2011-11-03 13:46:00,0.0,,United Kingdom
+547337,85025C,barcode problem,-230,2011-03-22 11:47:00,0.0,,United Kingdom
+568543,84920,Unknown Product,-21,2011-09-27 14:33:00,0.0,,United Kingdom
+572514,20774,Unknown Product,-4,2011-10-24 14:36:00,0.0,,United Kingdom
+567127,85230E,Damaged,-48,2011-09-16 14:01:00,0.0,,United Kingdom
+579735,21793,check,-40,2011-11-30 14:25:00,0.0,,United Kingdom
+555821,21399,Unknown Product,-116,2011-06-07 12:01:00,0.0,,United Kingdom
+572898,22180,Unknown Product,-15,2011-10-26 14:50:00,0.0,,United Kingdom
+541802,20854,Unknown Product,-80,2011-01-21 14:45:00,0.0,,United Kingdom
+573499,21192,check,-164,2011-10-31 12:01:00,0.0,,United Kingdom
+571458,21761,damaged,-2,2011-10-17 14:02:00,0.0,,United Kingdom
+558477,84597C,Unknown Product,-1,2011-06-29 16:04:00,0.0,,United Kingdom
+561254,DCGS0067,ebay,-11,2011-07-26 11:52:00,0.0,,United Kingdom
+558451,21817,Unknown Product,-80,2011-06-29 13:41:00,0.0,,United Kingdom
+552215,17096,Unknown Product,-41,2011-05-06 15:12:00,0.0,,United Kingdom
+568372,90082D,Unknown Product,-19,2011-09-26 16:54:00,0.0,,United Kingdom
+545554,22988,Unknown Product,-70,2011-03-03 15:12:00,0.0,,United Kingdom
+580378,22792,damages,-73,2011-12-02 17:56:00,0.0,,United Kingdom
+543269,84638,Unknown Product,-18,2011-02-04 17:25:00,0.0,,United Kingdom
+540010,22501,reverse 21/5/10 adjustment,-100,2011-01-04 11:13:00,0.0,,United Kingdom
+543655,21717,Unknown Product,-42,2011-02-11 10:30:00,0.0,,United Kingdom
+561805,23284,Unknown Product,-15,2011-07-29 14:42:00,0.0,,United Kingdom
+563715,90120D,Unknown Product,-18,2011-08-18 16:08:00,0.0,,United Kingdom
+541482,22837,Unknown Product,-35,2011-01-18 12:32:00,0.0,,United Kingdom
+561110,85087,Unknown Product,-16,2011-07-25 11:44:00,0.0,,United Kingdom
+560113,21865,Unknown Product,-40,2011-07-15 09:52:00,0.0,,United Kingdom
+553041,22521,Unknown Product,-9,2011-05-13 09:01:00,0.0,,United Kingdom
+540100,22837,?,-106,2011-01-04 16:53:00,0.0,,United Kingdom
+537012,21535,Unknown Product,-12,2010-12-03 15:39:00,0.0,,United Kingdom
+551449,22525,Unknown Product,-4,2011-04-28 16:00:00,0.0,,United Kingdom
+555824,21043,Unknown Product,-12,2011-06-07 12:06:00,0.0,,United Kingdom
+542529,DCGS0055,Unknown Product,-1,2011-01-28 13:08:00,0.0,,United Kingdom
+550970,82599,Unknown Product,-11,2011-04-21 17:02:00,0.0,,United Kingdom
+567364,22925,Unknown Product,-20,2011-09-19 16:58:00,0.0,,United Kingdom
+549346,22033,Unknown Product,-50,2011-04-08 11:10:00,0.0,,United Kingdom
+543783,20966,Unknown Product,-41,2011-02-11 16:45:00,0.0,,United Kingdom
+576843,10133,damaged,-82,2011-11-16 15:32:00,0.0,,United Kingdom
+558379,22618,"mouldy, unsaleable.",-1681,2011-06-28 16:34:00,0.0,,United Kingdom
+569335,84660A,damaged,-15,2011-10-03 13:57:00,0.0,,United Kingdom
+561609,47589,Unknown Product,-1,2011-07-28 12:24:00,0.0,,United Kingdom
+551328,21320,Unknown Product,-23,2011-04-27 16:08:00,0.0,,United Kingdom
+580547,21201,???,-390,2011-12-05 09:29:00,0.0,,United Kingdom
+569874,90180A,stock check,-32,2011-10-06 15:06:00,0.0,,United Kingdom
+552733,23059,Thrown away-rusty,-2376,2011-05-11 10:48:00,0.0,,United Kingdom
+578475,72807C,damages,-149,2011-11-24 12:44:00,0.0,,United Kingdom
+573490,85035A,CHECK,-59,2011-10-31 11:55:00,0.0,,United Kingdom
+537007,21172,Unknown Product,-80,2010-12-03 15:36:00,0.0,,United Kingdom
+538161,46000S,Dotcom sales,-100,2010-12-09 17:25:00,0.0,,United Kingdom
+566766,21311,Unknown Product,-117,2011-09-14 17:51:00,0.0,,United Kingdom
+556286,16052,Unknown Product,-16,2011-06-10 09:22:00,0.0,,United Kingdom
+542560,47579,Unknown Product,-1,2011-01-28 14:51:00,0.0,,United Kingdom
+549035,72051S,Unknown Product,-15,2011-04-05 17:09:00,0.0,,United Kingdom
+576424,85036C,check,-4,2011-11-15 11:24:00,0.0,,United Kingdom
+554143,79030G,damages,-413,2011-05-23 10:40:00,0.0,,United Kingdom
+561484,77081,Unknown Product,-39,2011-07-27 13:41:00,0.0,,United Kingdom
+551722,20975,Unknown Product,-170,2011-05-03 16:50:00,0.0,,United Kingdom
+556046,21890,missing,-140,2011-06-08 12:56:00,0.0,,United Kingdom
+537014,21040,Unknown Product,-20,2010-12-03 15:40:00,0.0,,United Kingdom
+547560,72732,thrown away-can't sell,-2472,2011-03-23 17:28:00,0.0,,United Kingdom
+551689,22625,Unknown Product,-9,2011-05-03 13:35:00,0.0,,United Kingdom
+551554,22720,Unknown Product,-4,2011-05-03 10:19:00,0.0,,United Kingdom
+576835,21618,Unknown Product,-2,2011-11-16 15:10:00,0.0,,United Kingdom
+556292,21472,Unknown Product,-1,2011-06-10 09:24:00,0.0,,United Kingdom
+555333,84805B,wet damaged,-96,2011-06-02 11:12:00,0.0,,United Kingdom
+542557,22765,Unknown Product,-1,2011-01-28 14:50:00,0.0,,United Kingdom
+567693,85199L,?,-250,2011-09-21 17:26:00,0.0,,United Kingdom
+580359,20775,Unknown Product,-35,2011-12-02 16:11:00,0.0,,United Kingdom
+547997,20857,Unknown Product,-34,2011-03-29 10:22:00,0.0,,United Kingdom
+549147,20773,Unknown Product,-4,2011-04-06 15:30:00,0.0,,United Kingdom
+547346,21000,Unknown Product,-41,2011-03-22 11:56:00,0.0,,United Kingdom
+541600,22866,Unknown Product,-64,2011-01-19 16:48:00,0.0,,United Kingdom
+572690,21539,damages?,-111,2011-10-25 14:14:00,0.0,,United Kingdom
+550922,22784,damages,-25,2011-04-21 14:29:00,0.0,,United Kingdom
+549466,20816,Unknown Product,-11,2011-04-08 14:22:00,0.0,,United Kingdom
+551735,21656,samples,-19,2011-05-04 10:25:00,0.0,,United Kingdom
+569885,90164A,Unknown Product,-15,2011-10-06 15:17:00,0.0,,United Kingdom
+547700,21147,Unknown Product,-105,2011-03-24 16:39:00,0.0,,United Kingdom
+578476,72807B,????missing,-124,2011-11-24 12:45:00,0.0,,United Kingdom
+561526,21051,Unknown Product,-2,2011-07-27 17:40:00,0.0,,United Kingdom
+579742,85204,lost??,-1131,2011-11-30 14:34:00,0.0,,United Kingdom
+557599,23116,Damaged,-1440,2011-06-21 11:34:00,0.0,,United Kingdom
+559373,16156S,Unknown Product,-110,2011-07-08 10:36:00,0.0,,United Kingdom
+547995,35823P,Unknown Product,-12,2011-03-29 10:20:00,0.0,,United Kingdom
+577124,22759,check,-327,2011-11-17 18:41:00,0.0,,United Kingdom
+561501,21278,Unknown Product,-1,2011-07-27 14:13:00,0.0,,United Kingdom
+556261,79051A,sold as set on dotcom,-6,2011-06-09 18:03:00,0.0,,United Kingdom
+549244,79331,Unknown Product,-3,2011-04-07 11:53:00,0.0,,United Kingdom
+553394,15058A,wet/rusty,-30,2011-05-16 16:47:00,0.0,,United Kingdom
+542551,21282,Unknown Product,-1,2011-01-28 14:46:00,0.0,,United Kingdom
+553744,85141,Unknown Product,-7,2011-05-19 09:44:00,0.0,,United Kingdom
+568087,85049D,Unknown Product,-8,2011-09-23 14:40:00,0.0,,United Kingdom
+538072,22423,faulty,-13,2010-12-09 14:10:00,0.0,,United Kingdom
+544554,22588,Unknown Product,-41,2011-02-21 12:12:00,0.0,,United Kingdom
+537027,18098C,Unknown Product,-140,2010-12-03 16:36:00,0.0,,United Kingdom
+547989,21621,re dotcom quick fix.,-100,2011-03-29 09:36:00,0.0,,United Kingdom
+554316,21195,Unknown Product,-1,2011-05-23 15:29:00,0.0,,United Kingdom
+556301,22968,water damage,-50,2011-06-10 10:18:00,0.0,,United Kingdom
+558308,84576,Unknown Product,-10,2011-06-28 11:02:00,0.0,,United Kingdom
+561478,20954,Unknown Product,-2,2011-07-27 13:32:00,0.0,,United Kingdom
+545561,37379A,Unknown Product,-9,2011-03-03 16:12:00,0.0,,United Kingdom
+575386,20977,Unknown Product,-16,2011-11-09 15:22:00,0.0,,United Kingdom
+551448,22734,Unknown Product,-4,2011-04-28 15:59:00,0.0,,United Kingdom
+557596,23114,Damaged,-1440,2011-06-21 11:33:00,0.0,,United Kingdom
+559365,22451,Unknown Product,-3,2011-07-08 08:53:00,0.0,,United Kingdom
+556963,35965,found some more on shelf,-9,2011-06-16 09:40:00,0.0,,United Kingdom
+561255,DCGS0066P,Unknown Product,-3,2011-07-26 11:52:00,0.0,,United Kingdom
+568371,22687,Unknown Product,-41,2011-09-26 16:48:00,0.0,,United Kingdom
+578328,72807B,wet pallet,-696,2011-11-23 17:55:00,0.0,,United Kingdom
+539999,20892,Unknown Product,-1,2011-01-04 10:16:00,0.0,,United Kingdom
+573591,79323B,"Unsaleable, destroyed.",-1671,2011-10-31 15:15:00,0.0,,United Kingdom
+557597,23115,Damaged,-1440,2011-06-21 11:33:00,0.0,,United Kingdom
+566711,21578,Unknown Product,-31,2011-09-14 12:03:00,0.0,,United Kingdom
+552228,84912B,Unknown Product,-93,2011-05-06 15:29:00,0.0,,United Kingdom
+571024,22812,?,-270,2011-10-13 12:18:00,0.0,,United Kingdom
+576411,85111,check,-117,2011-11-15 11:20:00,0.0,,United Kingdom
+537451,84881,Unknown Product,-11,2010-12-07 09:27:00,0.0,,United Kingdom
+572480,22049,damaged,-100,2011-10-24 13:44:00,0.0,,United Kingdom
+549328,51008,Unknown Product,-110,2011-04-08 10:49:00,0.0,,United Kingdom
+549171,84251F,Unknown Product,-2,2011-04-06 17:26:00,0.0,,United Kingdom
+551461,21806,Unknown Product,-3,2011-04-28 16:05:00,0.0,,United Kingdom
+543266,82095,Unknown Product,-5,2011-02-04 17:24:00,0.0,,United Kingdom
+567694,22665,Unknown Product,-24,2011-09-21 17:30:00,0.0,,United Kingdom
+569886,90191,??,-60,2011-10-06 15:24:00,0.0,,United Kingdom
+565048,84976,Unknown Product,-66,2011-08-31 17:06:00,0.0,,United Kingdom
+537870,21486,Unknown Product,-77,2010-12-08 17:08:00,0.0,,United Kingdom
+546672,85206A,Unknown Product,-77,2011-03-15 15:47:00,0.0,,United Kingdom
+546145,21537,?,-80,2011-03-09 16:39:00,0.0,,United Kingdom
+558741,37444C,Unknown Product,-1,2011-07-01 15:52:00,0.0,,United Kingdom
+556242,21700,sold as set on dotcom and amazon,-1206,2011-06-09 16:06:00,0.0,,United Kingdom
